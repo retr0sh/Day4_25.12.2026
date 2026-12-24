@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="finpulse_background">#F5F7FB</color>
+    <color name="finpulse_background_dark">#0E1318</color>
+    <color name="ic_launcher_background">#12B886</color>
+</resources>
